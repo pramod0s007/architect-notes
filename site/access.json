@@ -575,6 +575,21 @@
     "explorer": "free"
    }
   },
+  "039": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "private",
+    "implementation": "private",
+    "explorer": "private"
+   }
+  },
   "041": {
    "status": "published",
    "access": "free",
