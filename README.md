@@ -34,9 +34,9 @@ Patterns are not the destination. They are the result of good architectural reas
 
 ---
 
-## Series — 273 Papers
+## Series
 
-**Medium publishing status (confirmed October 13, 2026):** Papers 1–38 are published and linked below. Papers 39–273 are authored but not yet published: **38 published, 235 remaining**. Next: Paper 39, Service Discovery.
+**Publishing status:** Papers 1–38 are published and linked below. More papers are published over time.
 
 ### [Volume 1 — Thinking Like an Architect](volume-1-thinking-like-an-architect/)
 Foundation papers. Read these before anything else.
