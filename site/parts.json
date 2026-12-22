@@ -1,0 +1,22 @@
+[
+  {"title": "The Architect's Mindset", "blurb": "How to think in pressures and trade-offs, and the design patterns that follow from them.",
+   "volumes": ["1", "2", "3", "4", "5", "6", "7"]},
+  {"title": "Distributed Systems & Concurrency", "blurb": "Threads, networks, failure, consensus, streaming and events: what breaks when work spreads out.",
+   "volumes": ["8", "8b", "9", "15", "16", "24"]},
+  {"title": "Data, Storage & System Design", "blurb": "System design blueprints, data architecture, caching, database internals and the data platform.",
+   "volumes": ["10", "11", "22", "23", "41"]},
+  {"title": "Production Engineering", "blurb": "Observability, performance, Kubernetes, chaos testing, cost and capacity: keeping a system healthy under load.",
+   "volumes": ["12", "19", "20", "25", "26", "29", "45"]},
+  {"title": "Platforms, APIs & Evolution", "blurb": "Multi-tenancy, API design, frontends, global reach, workflows, real-time, offline, migration and governance.",
+   "volumes": ["18", "21", "27", "40", "42", "43", "44", "46", "47"]},
+  {"title": "Security, Privacy & Trust", "blurb": "Security architecture, privacy and compliance, zero trust, secrets and crypto, supply chain, threat response.",
+   "volumes": ["17", "28", "36", "37", "38", "39"]},
+  {"title": "AI Systems & Retrieval", "blurb": "Retrieval, model serving and the platform that versions prompts and models.",
+   "volumes": ["13", "14", "48"]},
+  {"title": "Agentic AI", "blurb": "Securing, bounding and assuring agents, their memory, identity, protocols and multi-agent coordination.",
+   "volumes": ["31", "32", "33", "34", "35", "49"]},
+  {"title": "The AI Architecture Playbook", "blurb": "Agent vs agentic, MCP, prompt vs context vs harness, harness engineering and context rot: the working vocabulary for AI-era architecture.",
+   "volumes": ["51"]},
+  {"title": "Capstones", "blurb": "One system, end to end: the whole toolbox applied to a single platform.",
+   "volumes": ["30", "50"]}
+]

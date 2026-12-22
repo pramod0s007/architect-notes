@@ -1,0 +1,579 @@
+{
+ "_comment": "Private by default. Only papers listed here are built into the public site. access: private|free|medium_member|premium; status: draft|review|approved|scheduled|published|archived. Only access=free and status in approved/scheduled/published is exported.",
+ "default": {
+  "status": "draft",
+  "access": "private"
+ },
+ "papers": {
+  "001": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "002": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "003": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "004": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "005": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "006": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "007": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "008": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "009": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "010": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "011": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "012": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "013": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "014": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "015": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "016": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "017": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "018": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "019": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "020": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "021": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "022": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "023": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "024": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "025": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "026": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "027": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "028": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "029": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "030": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "031": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "032": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "033": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "034": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "035": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "036": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "037": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  },
+  "038": {
+   "status": "published",
+   "access": "free",
+   "platforms": {
+    "website": true,
+    "medium": true,
+    "linkedin": false
+   },
+   "resources": {
+    "diagrams": "free",
+    "snippets": "free",
+    "implementation": "free",
+    "explorer": "free"
+   }
+  }
+ }
+}
