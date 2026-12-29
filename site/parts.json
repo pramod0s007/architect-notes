@@ -18,5 +18,7 @@
   {"title": "The AI Architecture Playbook", "blurb": "Agent vs agentic, MCP, prompt vs context vs harness, harness engineering and context rot: the working vocabulary for AI-era architecture.",
    "volumes": ["51"]},
   {"title": "Capstones", "blurb": "One system, end to end: the whole toolbox applied to a single platform.",
-   "volumes": ["30", "50"]}
+   "volumes": ["30", "50"]},
+  {"title": "Variation and Reuse", "blurb": "The style check: fixing the order of a sequence while letting its steps vary, and the other small reuse patterns that keep near-duplicate workflows in sync.",
+   "volumes": ["55"]}
 ]
